@@ -1,0 +1,2841 @@
+{
+  "created_at": "2026-12-21T02:11:09.199126+00:00",
+  "data": {
+    "budgets": {
+      "days": [
+        {
+          "budget": "420760624999999999999999",
+          "day": "2026-12-14",
+          "miners": 24,
+          "paid": "267660690932665132134829",
+          "top5Pct": 41.32,
+          "totalOre": "68642"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-15",
+          "miners": 8,
+          "paid": "192990274343456720505899",
+          "top5Pct": 40.52,
+          "totalOre": "24827"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-16",
+          "miners": 14,
+          "paid": "331373805996736250242351",
+          "top5Pct": 44.32,
+          "totalOre": "30946"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-17",
+          "miners": 11,
+          "paid": "262663655998677977305272",
+          "top5Pct": 39.61,
+          "totalOre": "18154"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-18",
+          "miners": 17,
+          "paid": "381095252850546551074247",
+          "top5Pct": 40.76,
+          "totalOre": "26530"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-19",
+          "miners": 16,
+          "paid": "392235997563208884688083",
+          "top5Pct": 48.8,
+          "totalOre": "25392"
+        },
+        {
+          "budget": "420760625000000000000000",
+          "day": "2026-12-20",
+          "miners": 12,
+          "paid": "354121617527526747688787",
+          "top5Pct": 46.86,
+          "totalOre": "19254"
+        }
+      ],
+      "events": "1262281875000000000000000",
+      "mining": "2945324374999999999999999"
+    },
+    "chainId": 8453,
+    "cumulative": {
+      "0x02bb3abe15b69262963cef8143148aeda47c3dbf": "95330644127265406016586",
+      "0x04aef00489f3022d779d7a3eabf6b0189dd2f136": "2447389404123311575001",
+      "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f": "44094279422851252896181",
+      "0x0f17d5143bc1952cece8a630202311a4dcdea9f9": "9555414968691988242063",
+      "0x0f679d10bda28868951eae2b48b47fc39c9aa588": "3150708913638879986014",
+      "0x11462ebc66110f498b53091b5345abb18b6b29db": "2825830368069112205355",
+      "0x14f7b8dec56225d00eeeb4a5c3048e201fd0657c": "41777572179732313575525",
+      "0x17df1123333eb91f42bd6a3df7ce8b3ea28579e3": "3351560731655882909484",
+      "0x189c4fd81db436907ac16822fe065a3da107813a": "1078841962646776026339",
+      "0x19914bb480a9b95a45891557157257bb250f8206": "10390240488862150770122",
+      "0x19b0ee147627addd8d6e51cd4556e526160a3d21": "114739132898358343255799",
+      "0x1afa01210b7d5231a5dc7167e39577a365b9b597": "13138767404568602868395",
+      "0x20134564f2eed030a83d91cc37facf53256252ad": "16556766313559552264481",
+      "0x21737e61bcb3260bc25067b82d6895e59477ef5d": "9347240136068738089903",
+      "0x21c61587e7f991e37ca46080d9c4f83303420748": "10468075603337293042346",
+      "0x22532b04afd52b6351d78d97645b985dde260064": "707265309225447588155",
+      "0x2335663e5908b0bc9391af9ed093282ddb4e2ddf": "12257270825503445249622",
+      "0x25fe13fdc1d2f72b622ddc8a411d10eb411a7bd6": "19767490610264104576002",
+      "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "231742611205500348761894",
+      "0x2b4efcbc46cea11d3b8a45a7b7d3908d8998458b": "2384485928804522012761",
+      "0x2c26068a12feab6e307c6a93f37abacd1759c559": "93182843750000000000000",
+      "0x2d8db64ef4e2ced8aa8858072c96711218c52a79": "289584374999999999999998",
+      "0x30ecfc0af2c322e475ee0a2be8f21fff2721b3f1": "2218241197116176526487",
+      "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65": "66495261547639970902050",
+      "0x33d68ec05d2d0cc05de92a41a5c0924dddeac83a": "12914417483305365295426",
+      "0x34d36bf1683330583b0bfad1089bb372ea51080e": "7117145039600596238909",
+      "0x36b450c1078a9f6e275edf5013515acbf738c648": "55783308317399617590822",
+      "0x36e641aa8e0ab62970b5fc649cff75ca76d5aa98": "87103910727155048187118",
+      "0x380212340040711c85cbbb43ef7342f49e44a26d": "18088185223016683690840",
+      "0x38cfbaae20a95fa24c67b2e74c4acba7fb2938ea": "12010269717200418154361",
+      "0x3a53889b140d3386acd335a8ef78c26ce6cc1a90": "7104276650420136004755",
+      "0x3bd6c6933e019ca1cd0619a6168b4e3555518bfc": "6919829738833539315211",
+      "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769": "138459064845890410958903",
+      "0x3dc78bda545daa940aa039b8b48f3fb3d5e584d9": "1366307983730978295300",
+      "0x400fd0b9786f1d230749f10719dd8c95aab1d0da": "156380898614635643820150",
+      "0x470bed46799399a9c80c4c611823b3072d73036e": "207270471855815211453999",
+      "0x473d65fee18ce4a2b850d59efd348fa420834396": "21624211621715314070477",
+      "0x48fc5b15aa8322f42da8c76e0b04a322c977e94f": "42500000000000000000000",
+      "0x4a87606fa12c4857807c8e846d513fe31f9def74": "2235555295177961640450",
+      "0x50975580289b65d057322c577fa6686ed4d707b9": "6209471069097637015238",
+      "0x53dae40fe6d0389525bb5084370381ec02479e82": "16855755526528682936090",
+      "0x5556c663430c10db48c395218ff3423d5b1ff51c": "5614370947983415001884",
+      "0x5930e38d356424cc1aeaf60f36f242b2fc848ed9": "7258697320585658814605",
+      "0x5b1273b81f5f927b6136b48b56155f6a4a9377dc": "18554152306024771346104",
+      "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6": "32015327800631329650282",
+      "0x5cdc18c1923ff89f6338c79d60f67c90699c954c": "1950828545552316531288",
+      "0x5e28cf6b1287bcb4fddbdc093884f4c68e4f9a69": "3377297510016803377793",
+      "0x62306842424eab67160ebb94c556d2c3f0225a0d": "1464329144710174300770",
+      "0x64df09a55dae8f7717542eeabda95fd6f4a2e7a0": "22906339550670150100233",
+      "0x689f6d6efe0234bf9741a14f57e6e79acdac5195": "18941145832742442485047",
+      "0x68f339ff15e266a714012c635a778f032cd3e77b": "334949631448470222276462",
+      "0x6a938f97505dc411e1e2527196dd64e9db330457": "169873372376560892385785",
+      "0x6b5ca4508ebb2f3c87d3a17298d21a9345103fd9": "178526562500000000000000",
+      "0x6bc82f11fa9cbf797a8fe1ea3a5878edff60ce99": "46452533655459322736296",
+      "0x6bfd73ee5b05a259618c923aade2e22da766d060": "257856960210049111183859",
+      "0x6c36ec2dee7eca0c30fd55948254a1dc9e9efacb": "5577245079077651397060",
+      "0x6ce47074945bc07f15b683fa180c0970b1b7af14": "93074938964454588486113",
+      "0x6e77e728c2c685e0fa81fa3842044c036c10188a": "26529636711281070745697",
+      "0x70bfabb0c53d5188f8158a264120cd374026ed02": "115107444561209523911272",
+      "0x74e3da73b881d173379125bd15cc23ed62df3a01": "220200409722222222222220",
+      "0x78f9a5d87530c65726570532a31b17fffef90344": "186561217202564744145715",
+      "0x79349de35efb4d02b2f55cbe8a76266584399462": "70548175780063442721981",
+      "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137": "88988588152084416140551",
+      "0x7ded50acb8d620e1d11e60fdf99b85c5a21560ad": "6787762906309751434034",
+      "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5": "114618265369817862135455",
+      "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6": "19881723753059225535170",
+      "0x7f7b499459eaf9fcb14d702f913077cb627ff2f8": "15886076962071677325978",
+      "0x82b627c3dd672aefe82c336f009d6afb8dd34664": "7224381616104431523527",
+      "0x836f027e3546b4dccf033f68e0694c7f1b6d33e8": "7245828931405198580451",
+      "0x863ca3edb20d4769cd7a35e66918f313e40633a5": "42500000000000000000000",
+      "0x874e85445647d28fcdf06f327df19cbffd4d718a": "15459733535998563985378",
+      "0x89b0a524c407bc7d6d1baae6a281a041f4ceecc8": "6340573359117340012516",
+      "0x8bf422d04eee78682b3eb42290ffb441bfe70594": "56909194240353722657850",
+      "0x8d7d769cdd818b66abab8abcafe0a7545197f524": "20002522665559774755436",
+      "0x8f2496e602a8810659dce936d9a3d08d47fde896": "17464381970546637680981",
+      "0x93762beb09fdd82a0bdc76abe27661f258541a31": "127947222610663780728975",
+      "0x971b296295ff79780e982729011f3114c599f84c": "3967739107040704800546",
+      "0x98ccf1b657b8ca30cde3b10d84204fa718da37c7": "2095005575054166719460",
+      "0x995cdabb8bbe47ec8ab410b240334965886ce325": "4953624083536783256762",
+      "0x9eea0c6674e920a88a12f3b8010544a416c29e38": "82859652431821487832895",
+      "0xa2bd4a27bc948636363336812acddf89660049d1": "80061108638845491135959",
+      "0xa32ade22cf93bbc768bc8a7702ec24ff99b834af": "15910120708826487551432",
+      "0xa3ccb898232a198b40d837866c3379dea9c63414": "16460819646064756809099",
+      "0xad7f6d7a3cb91d8e5267aeb6eb5a042d9f2606a5": "7099987187359982593370",
+      "0xb1cbcc0c346824c7531103e9f0512b5fd1278661": "36393754731394809110232",
+      "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7": "99124820210293978812021",
+      "0xb4a4e05106f88532ad561bab675f3a57dc136239": "2151554141414877188893",
+      "0xb4bce6d50c9d2bc4c20dc97b2b8368ed9cb1cc8b": "9799235181644359464627",
+      "0xb6defe5f313e2c1d0ff8860105d60eb21903d266": "18709529416350268461395",
+      "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f": "163088522730824948349284",
+      "0xb84878d518f77640036c3189283e57c0acad9df1": "27546144973257675807717",
+      "0xb8663d88781b3e5350fe6925ea6895d45f789eee": "25679142533471260257208",
+      "0xbb39121598069dcd1cd57309a91f1ecece774fcb": "15734234221174015523132",
+      "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056": "4756897023064476280147",
+      "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7": "48203668688457252706665",
+      "0xc06f71181833fa77d91bdd5670174bfbd21c96e4": "59695197443757600324280",
+      "0xc3debcd2a845baa5121a2d2df2483b178401af9d": "17314013218267191546426",
+      "0xc5134b3c40d63191b781843b2ed3d274df961ce7": "6230544856647763074984",
+      "0xc5160e67a9eef31077957801f54823b926a9300c": "209018856419226374752645",
+      "0xc6907911a6ad0f5dc1be40639b632def943c2b4a": "157210156249999999999999",
+      "0xc93a27251ada401860207f4a86fa62112ba46b3d": "368347215108010504872637",
+      "0xc97a6f4493d423d11391a837d1b20a2f15f27e8b": "40678145793499043977055",
+      "0xcd1380c4d586b725f314ca9ee4838f4f34d40b03": "98695225641676089241969",
+      "0xd1135d6313f9c76cf01e4cc2b972210fb763237b": "68989780417010042544150",
+      "0xd12b07c014adca5cd3b174c3200c8f8c59fb6233": "862649354434068649189",
+      "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897": "7766620907493834399083",
+      "0xd652df475c96a75dcb7a9b727c98c720cec3850e": "8269598470363288718929",
+      "0xda74ad8d3491916a4e460210129bf6da0e9b8d2f": "6066013391911920389582",
+      "0xdde5032e5660d22657c0993c36044d0fdfa7dd44": "29673124937517878754906",
+      "0xe0232ac1cdf23bb5dfb2e495c23005480c15c171": "12508740708488290827983",
+      "0xe8d9d5ee6e1ebe118059a37b01aba159ba0adea7": "7284434098946579282914",
+      "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "150351489172517865873322",
+      "0xeabd1672d6c38720b5cfe94c7c9840bf0cd7e798": "48230727055449330783938",
+      "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "456094088384793766727224",
+      "0xf52e4379b0227bc0d6cef21995fd1716dcb95d24": "19715685329751202526846",
+      "0xfa6477e40e52333473f6c75741a9854e9cdb7306": "9488799022252548193372",
+      "0xfaf09a90f8b218aba3d930138946d4803c4f5de9": "13479923518164435946462"
+    },
+    "earnings": [
+      {
+        "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+        "amount": "42076062499999999999999",
+        "detail": "2026-12-14: 11680 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6c36ec2dee7eca0c30fd55948254a1dc9e9efacb",
+        "amount": "2366096577168497421403",
+        "detail": "2026-12-14: 386 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+        "amount": "11216531984843419146327",
+        "detail": "2026-12-14: 7176 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+        "amount": "42076062499999999999999",
+        "detail": "2026-12-14: 6970 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+        "amount": "11666693803633121586982",
+        "detail": "2026-12-14: 7464 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+        "amount": "21068067191005506832551",
+        "detail": "2026-12-14: 3437 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+        "amount": "11355644491344403581113",
+        "detail": "2026-12-14: 7265 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+        "amount": "18524206881355438361353",
+        "detail": "2026-12-14: 3022 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x50975580289b65d057322c577fa6686ed4d707b9",
+        "amount": "6209471069097637015238",
+        "detail": "2026-12-14: 1013 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb4a4e05106f88532ad561bab675f3a57dc136239",
+        "amount": "2151554141414877188893",
+        "detail": "2026-12-14: 351 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+        "amount": "7837192220179055685575",
+        "detail": "2026-12-14: 5014 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+        "amount": "19915667821814632440779",
+        "detail": "2026-12-14: 3249 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "26591002465691559103755",
+        "detail": "2026-12-14: 4338 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+        "amount": "4180512605256257102065",
+        "detail": "2026-12-14: 682 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+        "amount": "11107168388158853180268",
+        "detail": "2026-12-14: 1812 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x0f679d10bda28868951eae2b48b47fc39c9aa588",
+        "amount": "3150708913638879986014",
+        "detail": "2026-12-14: 514 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x189c4fd81db436907ac16822fe065a3da107813a",
+        "amount": "1078841962646776026339",
+        "detail": "2026-12-14: 176 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+        "amount": "2930036694006584889717",
+        "detail": "2026-12-14: 478 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "2286409386745724192185",
+        "detail": "2026-12-14: 373 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+        "amount": "2059607383234754232102",
+        "detail": "2026-12-14: 336 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+        "amount": "7190236489685615221001",
+        "detail": "2026-12-14: 1173 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x11462ebc66110f498b53091b5345abb18b6b29db",
+        "amount": "2825830368069112205355",
+        "detail": "2026-12-14: 461 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x33d68ec05d2d0cc05de92a41a5c0924dddeac83a",
+        "amount": "5412599164869904723055",
+        "detail": "2026-12-14: 883 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2b4efcbc46cea11d3b8a45a7b7d3908d8998458b",
+        "amount": "2384485928804522012761",
+        "detail": "2026-12-14: 389 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-15: 12500 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "31590518588633342731703",
+        "detail": "2026-12-15: 1864 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-15: 5905 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "26133358188665565714746",
+        "detail": "2026-12-15: 1542 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+        "amount": "28624670545172594352922",
+        "detail": "2026-12-15: 1689 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+        "amount": "8338269927901075442059",
+        "detail": "2026-12-15: 492 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+        "amount": "3152272777621138276875",
+        "detail": "2026-12-15: 186 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+        "amount": "10999059315463003987594",
+        "detail": "2026-12-15: 649 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "23358972201576940476959",
+        "detail": "2026-12-16: 1718 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "20517281171233762037096",
+        "detail": "2026-12-16: 1509 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+        "amount": "7274185173366509403477",
+        "detail": "2026-12-16: 535 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "27057249523363277968073",
+        "detail": "2026-12-16: 1990 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-16: 8388 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+        "amount": "30510787904737284301686",
+        "detail": "2026-12-16: 2244 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x04aef00489f3022d779d7a3eabf6b0189dd2f136",
+        "amount": "2447389404123311575001",
+        "detail": "2026-12-16: 180 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+        "amount": "29762974475699605764880",
+        "detail": "2026-12-16: 2189 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-16: 4028 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "26486191995734505267239",
+        "detail": "2026-12-16: 1948 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-16: 3442 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+        "amount": "5520222767078136108059",
+        "detail": "2026-12-16: 406 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "12114577550410392296257",
+        "detail": "2026-12-16: 891 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+        "amount": "20095786329412525043624",
+        "detail": "2026-12-16: 1478 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "28322655268811281260328",
+        "detail": "2026-12-17: 1222 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "21717126012173625647240",
+        "detail": "2026-12-17: 937 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-17: 4345 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "27511449921504902500826",
+        "detail": "2026-12-17: 1187 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+        "amount": "26677067278561198633909",
+        "detail": "2026-12-17: 1151 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-17: 6107 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "19260332674617164261319",
+        "detail": "2026-12-17: 831 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "19607992109177040872534",
+        "detail": "2026-12-17: 846 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+        "amount": "4310976988542469979067",
+        "detail": "2026-12-17: 186 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "22064785446733502258455",
+        "detail": "2026-12-17: 952 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+        "amount": "9039145298556791891594",
+        "detail": "2026-12-17: 390 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "23155315209197135318507",
+        "detail": "2026-12-18: 1460 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-18: 4625 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+        "amount": "26374855611571805503203",
+        "detail": "2026-12-18: 1663 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+        "amount": "19761316952506596306068",
+        "detail": "2026-12-18: 1246 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+        "amount": "30339806846023369770071",
+        "detail": "2026-12-18: 1913 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x5556c663430c10db48c395218ff3423d5b1ff51c",
+        "amount": "5614370947983415001884",
+        "detail": "2026-12-18: 354 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+        "amount": "16827253039012438748586",
+        "detail": "2026-12-18: 1061 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "29832293088013569543912",
+        "detail": "2026-12-18: 1881 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "23488371112891066716924",
+        "detail": "2026-12-18: 1481 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-18: 3182 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "27183705663399924613644",
+        "detail": "2026-12-18: 1714 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+        "amount": "17604383480964945344892",
+        "detail": "2026-12-18: 1110 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+        "amount": "16621075574820957406709",
+        "detail": "2026-12-18: 1048 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+        "amount": "4044250259140595552205",
+        "detail": "2026-12-18: 255 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "16700374599509988692046",
+        "detail": "2026-12-18: 1053 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+        "amount": "19967494416698077647945",
+        "detail": "2026-12-18: 1259 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "19428261048812664907651",
+        "detail": "2026-12-18: 1225 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb84878d518f77640036c3189283e57c0acad9df1",
+        "amount": "25816991719833018273471",
+        "detail": "2026-12-19: 1558 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+        "amount": "20298982578174228103339",
+        "detail": "2026-12-19: 1225 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "41592201037728418399495",
+        "detail": "2026-12-19: 2510 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-19: 3235 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-19: 3414 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+        "amount": "19188752510633270321361",
+        "detail": "2026-12-19: 1158 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-19: 2690 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "15824921111964398235664",
+        "detail": "2026-12-19: 955 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+        "amount": "5948844690256773787019",
+        "detail": "2026-12-19: 359 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "37515833924070573408947",
+        "detail": "2026-12-19: 2264 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+        "amount": "30473329764295841209829",
+        "detail": "2026-12-19: 1839 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "16885439385436357908002",
+        "detail": "2026-12-19: 1019 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "15626073935688405797101",
+        "detail": "2026-12-19: 943 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "22386877929072148708254",
+        "detail": "2026-12-19: 1351 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc5134b3c40d63191b781843b2ed3d274df961ce7",
+        "amount": "6230544856647763074984",
+        "detail": "2026-12-19: 376 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+        "amount": "8219016619407687460617",
+        "detail": "2026-12-19: 496 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-20: 2788 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+        "amount": "22443189045133478757660",
+        "detail": "2026-12-20: 1027 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-20: 2476 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "11013989560610782175132",
+        "detail": "2026-12-20: 504 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+        "amount": "26551581976472421315051",
+        "detail": "2026-12-20: 1215 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-20: 2787 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "28889869442713202451438",
+        "detail": "2026-12-20: 1322 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+        "amount": "42076062500000000000000",
+        "detail": "2026-12-20: 2700 tips (capped at 10% of the day)",
+        "kind": "mine"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "25917840513659499324815",
+        "detail": "2026-12-20: 1186 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+        "amount": "25480777435857484159135",
+        "detail": "2026-12-20: 1166 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "23076930507946400747896",
+        "detail": "2026-12-20: 1056 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "22443189045133478757660",
+        "detail": "2026-12-20: 1027 tips",
+        "kind": "mine"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "132539596875000000000000",
+        "detail": "#1 best shift 64,834",
+        "kind": "high"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "88359731250000000000000",
+        "detail": "#2 best shift 64,338",
+        "kind": "high"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "53015838750000000000000",
+        "detail": "#3 best shift 63,921",
+        "kind": "high"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "23945487168750000000000",
+        "detail": "#4 best shift 62,260",
+        "kind": "high"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "23945487168750000000000",
+        "detail": "#5 best shift 60,287",
+        "kind": "high"
+      },
+      {
+        "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+        "amount": "23945487168750000000000",
+        "detail": "#6 best shift 59,215",
+        "kind": "high"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "23945487168750000000000",
+        "detail": "#7 best shift 58,933",
+        "kind": "high"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "23945487168750000000000",
+        "detail": "#8 best shift 51,146",
+        "kind": "high"
+      },
+      {
+        "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+        "amount": "23945487168750000000000",
+        "detail": "#9 best shift 49,390",
+        "kind": "high"
+      },
+      {
+        "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+        "amount": "23945487168750000000000",
+        "detail": "#10 best shift 48,671",
+        "kind": "high"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "75736912500000000000000",
+        "detail": "#1 total score 1,881,918",
+        "kind": "grind"
+      },
+      {
+        "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+        "amount": "47335570312500000000000",
+        "detail": "#2 total score 1,364,854",
+        "kind": "grind"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "28401342187500000000000",
+        "detail": "#3 total score 1,297,718",
+        "kind": "grind"
+      },
+      {
+        "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+        "amount": "22721073750000000000000",
+        "detail": "#4 total score 1,111,717",
+        "kind": "grind"
+      },
+      {
+        "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+        "amount": "15147382500000000000000",
+        "detail": "#5 total score 1,094,317",
+        "kind": "grind"
+      },
+      {
+        "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+        "amount": "25245637500000000000000",
+        "detail": "draw 1 (2 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+        "amount": "25245637500000000000000",
+        "detail": "draw 2 (47 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "25245637500000000000000",
+        "detail": "draw 3 (31 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "25245637500000000000000",
+        "detail": "draw 4 (36 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+        "amount": "25245637500000000000000",
+        "detail": "draw 5 (11 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "25245637500000000000000",
+        "detail": "draw 6 (29 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "25245637500000000000000",
+        "detail": "draw 7 (32 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+        "amount": "25245637500000000000000",
+        "detail": "draw 8 (11 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "25245637500000000000000",
+        "detail": "draw 9 (25 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+        "amount": "25245637500000000000000",
+        "detail": "draw 10 (10 tickets)",
+        "kind": "raffle"
+      },
+      {
+        "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+        "amount": "7492997431506849315068",
+        "detail": "13 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+        "amount": "14409610445205479452054",
+        "detail": "25 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+        "amount": "7492997431506849315068",
+        "detail": "13 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+        "amount": "6340228595890410958904",
+        "detail": "11 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+        "amount": "2305537671232876712328",
+        "detail": "4 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+        "amount": "16715148116438356164383",
+        "detail": "29 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+        "amount": "1152768835616438356164",
+        "detail": "2 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+        "amount": "1729153253424657534246",
+        "detail": "3 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+        "amount": "13256841609589041095890",
+        "detail": "23 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+        "amount": "17291532534246575342465",
+        "detail": "30 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+        "amount": "10951303938356164383561",
+        "detail": "19 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+        "amount": "15562379280821917808219",
+        "detail": "27 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+        "amount": "4611075342465753424657",
+        "detail": "8 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+        "amount": "9798535102739726027397",
+        "detail": "17 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+        "amount": "576384417808219178082",
+        "detail": "1 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+        "amount": "1152768835616438356164",
+        "detail": "2 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+        "amount": "6340228595890410958904",
+        "detail": "11 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+        "amount": "9798535102739726027397",
+        "detail": "17 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+        "amount": "9798535102739726027397",
+        "detail": "17 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+        "amount": "4611075342465753424657",
+        "detail": "8 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+        "amount": "10374919520547945205479",
+        "detail": "18 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+        "amount": "7492997431506849315068",
+        "detail": "13 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+        "amount": "7492997431506849315068",
+        "detail": "13 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb84878d518f77640036c3189283e57c0acad9df1",
+        "amount": "1729153253424657534246",
+        "detail": "3 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+        "amount": "4611075342465753424657",
+        "detail": "8 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+        "amount": "576384417808219178082",
+        "detail": "1 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+        "amount": "1729153253424657534246",
+        "detail": "3 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+        "amount": "16715148116438356164383",
+        "detail": "29 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+        "amount": "7492997431506849315068",
+        "detail": "13 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+        "amount": "576384417808219178082",
+        "detail": "1 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+        "amount": "13833226027397260273972",
+        "detail": "24 order points",
+        "kind": "missions"
+      },
+      {
+        "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+        "amount": "18444301369863013698630",
+        "detail": "32 order points",
+        "kind": "missions"
+      }
+    ],
+    "epoch": 3,
+    "inputs": {
+      "cupScores": [
+        {
+          "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+          "best": 64834,
+          "total": 1297718
+        },
+        {
+          "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+          "best": 64338,
+          "total": 490257
+        },
+        {
+          "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+          "best": 63921,
+          "total": 402873
+        },
+        {
+          "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+          "best": 62260,
+          "total": 1881918
+        },
+        {
+          "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+          "best": 60287,
+          "total": 465986
+        },
+        {
+          "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+          "best": 59215,
+          "total": 305252
+        },
+        {
+          "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+          "best": 58933,
+          "total": 436541
+        },
+        {
+          "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+          "best": 51146,
+          "total": 551558
+        },
+        {
+          "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+          "best": 49390,
+          "total": 227452
+        },
+        {
+          "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+          "best": 48689,
+          "total": 374828
+        },
+        {
+          "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+          "best": 48671,
+          "total": 48671
+        },
+        {
+          "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+          "best": 48425,
+          "total": 303007
+        },
+        {
+          "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+          "best": 47624,
+          "total": 497579
+        },
+        {
+          "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+          "best": 46991,
+          "total": 355374
+        },
+        {
+          "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+          "best": 46728,
+          "total": 232196
+        },
+        {
+          "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+          "best": 46661,
+          "total": 1094317
+        },
+        {
+          "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+          "best": 44390,
+          "total": 276963
+        },
+        {
+          "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+          "best": 43653,
+          "total": 387497
+        },
+        {
+          "address": "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+          "best": 43050,
+          "total": 375077
+        },
+        {
+          "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+          "best": 41497,
+          "total": 355815
+        },
+        {
+          "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+          "best": 38980,
+          "total": 232459
+        },
+        {
+          "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+          "best": 36135,
+          "total": 185215
+        },
+        {
+          "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+          "best": 33487,
+          "total": 1111717
+        },
+        {
+          "address": "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+          "best": 29238,
+          "total": 177621
+        },
+        {
+          "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+          "best": 27972,
+          "total": 187915
+        },
+        {
+          "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+          "best": 26614,
+          "total": 274726
+        },
+        {
+          "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+          "best": 21677,
+          "total": 92093
+        },
+        {
+          "address": "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+          "best": 17545,
+          "total": 52254
+        },
+        {
+          "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+          "best": 17044,
+          "total": 61306
+        },
+        {
+          "address": "0x33d68ec05d2d0cc05de92a41a5c0924dddeac83a",
+          "best": 10285,
+          "total": 32425
+        },
+        {
+          "address": "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+          "best": 10033,
+          "total": 22316
+        },
+        {
+          "address": "0x0f679d10bda28868951eae2b48b47fc39c9aa588",
+          "best": 9956,
+          "total": 18497
+        },
+        {
+          "address": "0xb84878d518f77640036c3189283e57c0acad9df1",
+          "best": 7463,
+          "total": 41732
+        },
+        {
+          "address": "0x2b4efcbc46cea11d3b8a45a7b7d3908d8998458b",
+          "best": 7048,
+          "total": 13050
+        },
+        {
+          "address": "0x50975580289b65d057322c577fa6686ed4d707b9",
+          "best": 6865,
+          "total": 31572
+        },
+        {
+          "address": "0xc5134b3c40d63191b781843b2ed3d274df961ce7",
+          "best": 6780,
+          "total": 12347
+        },
+        {
+          "address": "0x11462ebc66110f498b53091b5345abb18b6b29db",
+          "best": 6362,
+          "total": 13485
+        },
+        {
+          "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+          "best": 5906,
+          "total": 36574
+        },
+        {
+          "address": "0x04aef00489f3022d779d7a3eabf6b0189dd2f136",
+          "best": 5721,
+          "total": 5721
+        },
+        {
+          "address": "0x5556c663430c10db48c395218ff3423d5b1ff51c",
+          "best": 5621,
+          "total": 11150
+        },
+        {
+          "address": "0x6c36ec2dee7eca0c30fd55948254a1dc9e9efacb",
+          "best": 4121,
+          "total": 10031
+        },
+        {
+          "address": "0x189c4fd81db436907ac16822fe065a3da107813a",
+          "best": 3077,
+          "total": 3457
+        },
+        {
+          "address": "0xb4a4e05106f88532ad561bab675f3a57dc136239",
+          "best": 2792,
+          "total": 6810
+        }
+      ],
+      "linkedWallets": [
+        {
+          "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        },
+        {
+          "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        },
+        {
+          "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+          "group": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769"
+        },
+        {
+          "address": "0x6831661bbe997d5c509f8ad0b231dd527179a77c",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        },
+        {
+          "address": "0x74e3da73b881d173379125bd15cc23ed62df3a01",
+          "group": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769"
+        },
+        {
+          "address": "0x9e56535d69a1cec06a3dcc5758c962008f7a304f",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        },
+        {
+          "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        },
+        {
+          "address": "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+          "group": "0x6831661bbe997d5c509f8ad0b231dd527179a77c"
+        }
+      ],
+      "orderPoints": [
+        {
+          "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+          "points": "13"
+        },
+        {
+          "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+          "points": "25"
+        },
+        {
+          "address": "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+          "points": "13"
+        },
+        {
+          "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+          "points": "11"
+        },
+        {
+          "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+          "points": "4"
+        },
+        {
+          "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+          "points": "29"
+        },
+        {
+          "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+          "points": "2"
+        },
+        {
+          "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+          "points": "3"
+        },
+        {
+          "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+          "points": "23"
+        },
+        {
+          "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+          "points": "30"
+        },
+        {
+          "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+          "points": "19"
+        },
+        {
+          "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+          "points": "27"
+        },
+        {
+          "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+          "points": "8"
+        },
+        {
+          "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+          "points": "17"
+        },
+        {
+          "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+          "points": "1"
+        },
+        {
+          "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+          "points": "2"
+        },
+        {
+          "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+          "points": "11"
+        },
+        {
+          "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+          "points": "17"
+        },
+        {
+          "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+          "points": "17"
+        },
+        {
+          "address": "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+          "points": "8"
+        },
+        {
+          "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+          "points": "18"
+        },
+        {
+          "address": "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+          "points": "13"
+        },
+        {
+          "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+          "points": "13"
+        },
+        {
+          "address": "0xb84878d518f77640036c3189283e57c0acad9df1",
+          "points": "3"
+        },
+        {
+          "address": "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+          "points": "8"
+        },
+        {
+          "address": "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+          "points": "1"
+        },
+        {
+          "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+          "points": "3"
+        },
+        {
+          "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+          "points": "29"
+        },
+        {
+          "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+          "points": "13"
+        },
+        {
+          "address": "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+          "points": "1"
+        },
+        {
+          "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+          "points": "24"
+        },
+        {
+          "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+          "points": "32"
+        }
+      ],
+      "raffleTickets": [
+        {
+          "address": "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+          "tickets": 47
+        },
+        {
+          "address": "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+          "tickets": 27
+        },
+        {
+          "address": "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+          "tickets": 11
+        },
+        {
+          "address": "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+          "tickets": 6
+        },
+        {
+          "address": "0x470bed46799399a9c80c4c611823b3072d73036e",
+          "tickets": 31
+        },
+        {
+          "address": "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+          "tickets": 2
+        },
+        {
+          "address": "0x68f339ff15e266a714012c635a778f032cd3e77b",
+          "tickets": 5
+        },
+        {
+          "address": "0x6a938f97505dc411e1e2527196dd64e9db330457",
+          "tickets": 25
+        },
+        {
+          "address": "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+          "tickets": 32
+        },
+        {
+          "address": "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+          "tickets": 21
+        },
+        {
+          "address": "0x78f9a5d87530c65726570532a31b17fffef90344",
+          "tickets": 29
+        },
+        {
+          "address": "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+          "tickets": 10
+        },
+        {
+          "address": "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+          "tickets": 19
+        },
+        {
+          "address": "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+          "tickets": 3
+        },
+        {
+          "address": "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+          "tickets": 2
+        },
+        {
+          "address": "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+          "tickets": 11
+        },
+        {
+          "address": "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+          "tickets": 19
+        },
+        {
+          "address": "0xa2bd4a27bc948636363336812acddf89660049d1",
+          "tickets": 19
+        },
+        {
+          "address": "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+          "tickets": 20
+        },
+        {
+          "address": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+          "tickets": 15
+        },
+        {
+          "address": "0xb84878d518f77640036c3189283e57c0acad9df1",
+          "tickets": 3
+        },
+        {
+          "address": "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+          "tickets": 8
+        },
+        {
+          "address": "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+          "tickets": 1
+        },
+        {
+          "address": "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+          "tickets": 3
+        },
+        {
+          "address": "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+          "tickets": 31
+        },
+        {
+          "address": "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+          "tickets": 15
+        },
+        {
+          "address": "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+          "tickets": 1
+        },
+        {
+          "address": "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+          "tickets": 26
+        },
+        {
+          "address": "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+          "tickets": 36
+        }
+      ],
+      "tipsByDay": {
+        "2026-12-14": {
+          "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f": "7265",
+          "0x0f679d10bda28868951eae2b48b47fc39c9aa588": "514",
+          "0x11462ebc66110f498b53091b5345abb18b6b29db": "461",
+          "0x189c4fd81db436907ac16822fe065a3da107813a": "176",
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "373",
+          "0x2b4efcbc46cea11d3b8a45a7b7d3908d8998458b": "389",
+          "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65": "7464",
+          "0x33d68ec05d2d0cc05de92a41a5c0924dddeac83a": "883",
+          "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769": "6970",
+          "0x400fd0b9786f1d230749f10719dd8c95aab1d0da": "3249",
+          "0x50975580289b65d057322c577fa6686ed4d707b9": "1013",
+          "0x68f339ff15e266a714012c635a778f032cd3e77b": "3022",
+          "0x6c36ec2dee7eca0c30fd55948254a1dc9e9efacb": "386",
+          "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137": "336",
+          "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5": "11680",
+          "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6": "478",
+          "0xb1cbcc0c346824c7531103e9f0512b5fd1278661": "5014",
+          "0xb4a4e05106f88532ad561bab675f3a57dc136239": "351",
+          "0xb6defe5f313e2c1d0ff8860105d60eb21903d266": "7176",
+          "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f": "1812",
+          "0xb8663d88781b3e5350fe6925ea6895d45f789eee": "3437",
+          "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056": "682",
+          "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897": "1173",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "4338"
+        },
+        "2026-12-15": {
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "1542",
+          "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769": "12500",
+          "0x400fd0b9786f1d230749f10719dd8c95aab1d0da": "1689",
+          "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5": "5905",
+          "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6": "186",
+          "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f": "492",
+          "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7": "649",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "1864"
+        },
+        "2026-12-16": {
+          "0x04aef00489f3022d779d7a3eabf6b0189dd2f136": "180",
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "891",
+          "0x470bed46799399a9c80c4c611823b3072d73036e": "1718",
+          "0x6a938f97505dc411e1e2527196dd64e9db330457": "3442",
+          "0x6bfd73ee5b05a259618c923aade2e22da766d060": "1509",
+          "0x78f9a5d87530c65726570532a31b17fffef90344": "1948",
+          "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5": "406",
+          "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6": "535",
+          "0x8bf422d04eee78682b3eb42290ffb441bfe70594": "2244",
+          "0x9eea0c6674e920a88a12f3b8010544a416c29e38": "2189",
+          "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f": "1478",
+          "0xc93a27251ada401860207f4a86fa62112ba46b3d": "4028",
+          "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "1990",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "8388"
+        },
+        "2026-12-17": {
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "937",
+          "0x470bed46799399a9c80c4c611823b3072d73036e": "1187",
+          "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6": "186",
+          "0x68f339ff15e266a714012c635a778f032cd3e77b": "390",
+          "0x6a938f97505dc411e1e2527196dd64e9db330457": "1222",
+          "0x6bfd73ee5b05a259618c923aade2e22da766d060": "831",
+          "0x78f9a5d87530c65726570532a31b17fffef90344": "846",
+          "0x9eea0c6674e920a88a12f3b8010544a416c29e38": "1151",
+          "0xc93a27251ada401860207f4a86fa62112ba46b3d": "4345",
+          "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "952",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "6107"
+        },
+        "2026-12-18": {
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "1881",
+          "0x400fd0b9786f1d230749f10719dd8c95aab1d0da": "255",
+          "0x470bed46799399a9c80c4c611823b3072d73036e": "1460",
+          "0x5556c663430c10db48c395218ff3423d5b1ff51c": "354",
+          "0x6a938f97505dc411e1e2527196dd64e9db330457": "1225",
+          "0x6bfd73ee5b05a259618c923aade2e22da766d060": "1053",
+          "0x6ce47074945bc07f15b683fa180c0970b1b7af14": "1110",
+          "0x78f9a5d87530c65726570532a31b17fffef90344": "1714",
+          "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137": "1246",
+          "0x93762beb09fdd82a0bdc76abe27661f258541a31": "1913",
+          "0x9eea0c6674e920a88a12f3b8010544a416c29e38": "1048",
+          "0xa2bd4a27bc948636363336812acddf89660049d1": "1259",
+          "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7": "1663",
+          "0xc93a27251ada401860207f4a86fa62112ba46b3d": "4625",
+          "0xd1135d6313f9c76cf01e4cc2b972210fb763237b": "1061",
+          "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "1481",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "3182"
+        },
+        "2026-12-19": {
+          "0x2a59e971079ba3eabee9716a5011d321a20f7c10": "3414",
+          "0x470bed46799399a9c80c4c611823b3072d73036e": "955",
+          "0x6a938f97505dc411e1e2527196dd64e9db330457": "943",
+          "0x6bfd73ee5b05a259618c923aade2e22da766d060": "2510",
+          "0x6ce47074945bc07f15b683fa180c0970b1b7af14": "3235",
+          "0x78f9a5d87530c65726570532a31b17fffef90344": "2264",
+          "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137": "1839",
+          "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6": "359",
+          "0x93762beb09fdd82a0bdc76abe27661f258541a31": "2690",
+          "0xa2bd4a27bc948636363336812acddf89660049d1": "496",
+          "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7": "1225",
+          "0xb84878d518f77640036c3189283e57c0acad9df1": "1558",
+          "0xc5134b3c40d63191b781843b2ed3d274df961ce7": "376",
+          "0xc93a27251ada401860207f4a86fa62112ba46b3d": "1351",
+          "0xd1135d6313f9c76cf01e4cc2b972210fb763237b": "1158",
+          "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "1019"
+        },
+        "2026-12-20": {
+          "0x470bed46799399a9c80c4c611823b3072d73036e": "1027",
+          "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6": "1215",
+          "0x6a938f97505dc411e1e2527196dd64e9db330457": "1186",
+          "0x6bfd73ee5b05a259618c923aade2e22da766d060": "1322",
+          "0x6ce47074945bc07f15b683fa180c0970b1b7af14": "1027",
+          "0x78f9a5d87530c65726570532a31b17fffef90344": "504",
+          "0xa2bd4a27bc948636363336812acddf89660049d1": "2700",
+          "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7": "2787",
+          "0xc93a27251ada401860207f4a86fa62112ba46b3d": "2788",
+          "0xd1135d6313f9c76cf01e4cc2b972210fb763237b": "1166",
+          "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4": "1056",
+          "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666": "2476"
+        }
+      }
+    },
+    "pantry": "0x19f11b11f6faf8d1ea41a05b7866928626a19091",
+    "period": "2026-12-14",
+    "raffleSeed": {
+      "block": "73140122",
+      "hash": "0x4324d841eadedf6d07b5780b00b2f07e577526dd542efc7d33dfaeb026942db7"
+    },
+    "root": "0x285df66c2235d9ae9b9af0c0a8a508e63e20b0ea117795333d60e6c254e0372e",
+    "total": "6721698853980506504394119",
+    "tree": {
+      "format": "standard-v1",
+      "leafEncoding": [
+        "address",
+        "uint256"
+      ],
+      "tree": [
+        "0x285df66c2235d9ae9b9af0c0a8a508e63e20b0ea117795333d60e6c254e0372e",
+        "0x20cb9c02e20174558cf15d57904e721bac46510c2b04844bd74b53decdeb316c",
+        "0x2e04f3c646b9afd0676a65f37d389eb7729032d53d317528f7f8a41ca785ad21",
+        "0x6e58e4d31f25043ac018268b234d5b1f122243c75e5f7aa18ab04ca39e0dbaec",
+        "0xcf73acf29d23804d8f8a3b7019e02d1abe58086999adcd63cb4ca3f3f267b5fc",
+        "0xa343ba52af4e504ffce2af99d4f200ffc5a64e6dd936861a3bc6d62e2eeccb3c",
+        "0xe0230292c6ff77d9d1ac2e8ac80dcf534a12e94b8823f0a55c254ddf582508ac",
+        "0xc3f3389199367db343bd3ddcfba01433c43753e2b56269602cb88683d86cd78a",
+        "0x51c46a3bb2d3d3c33f969fb5caeda2ac95841262b0ad59e12d7bf4632aef7408",
+        "0x6d105118793f65c0ef72d7cb32be84a14fb28c4fe699a089a7ec4a0b73c0feea",
+        "0x68da79d6cd469aba5bed967c4509751cd5bfe2914c926f7db88077c07bd41890",
+        "0x7ffb6c75114c7e6faa7fd51af6f8bc7f16717656f5a61ad848cc512fe6e37cbb",
+        "0x99b50596439ee991d0c69bfcea090bd89bc1f3e5c09b80d06d17b9a507760127",
+        "0xde981261048b193beab099e382a929e5cc95f644b5911a8d6a80bbefcbe0db9b",
+        "0xf02f5a779ecc1d65eb4e9cf5684a7b288029ec100aa0c7c5ac2aef6d08099530",
+        "0x035340733e85020532ea6d43423df4eccfb945b5f95b926e13b7bc0a057ff543",
+        "0xe179a713b7374ab50ee45d418848ccec1ff5da13d61bf6be94f572f49786a4cf",
+        "0x53c8c794c8a8e7d68c7cd37493b21de96518724dcf81343290802647f3de435f",
+        "0x792aec54a4eee7fefc907886a402d6f908aabc790068090f159885194fb7413c",
+        "0x04f593ad2d680f50dd30f96ffe11531d6cadeb37eda525d2c37afbc70090621a",
+        "0xd8f9f319a65ee2f9c0dac0a5f271692042fcc16f338c784e40229043255857db",
+        "0x140988e1b7d43ed7f925973be678274712b901e32008ed940bb5d9fd6c5c7dde",
+        "0xc09992aea7379eb5a533c8c60642452a09ec70158853930a255dbdb2602c49df",
+        "0xece5520a4a19d254bd4953e63509dcd7cc56dafaacb0775bf27c978f58d868f4",
+        "0x0f18e447712dab7b668b2648eb6d598de51138543686092784052184503685b7",
+        "0xfcac084961a5e2e7ddbb8c1e66ab8e9eabf41a24f07e320b7f8251396e16a788",
+        "0xa7bec60c778d960e834d69fabc3ea6e4496b294fdcdd2d00ac9a5d20903ea92e",
+        "0x957078f2686952cd93c95f145c9673111db49d81a10a8c6fe432808f7de9b6e3",
+        "0xcefc2f61e8430109b25e013de2d467b167935cfc1103c5b9f7f8e00ded2da634",
+        "0x626f492907d054fa3627a6d2abcd193112ac9ec0afdb6404e6a1ebeafbae15c7",
+        "0x7e570cae24ed31e1d8043302121ba6acdd4a74aaffbc0d6a191dc05b6cf42670",
+        "0x1712c97ba5b2fe221faa1fa4b9e0fecb79321f3012c06ffea118dff6cf1ba343",
+        "0x9e22a89b426ca2867b5e40fbc76ee64232ca9587005a44aff0ec9dde85285914",
+        "0xf90af5587ce4bc8b7d32616655b3c7487fdd6f63ca838dc86b7d019cdbe87391",
+        "0x5ba12d1cb6c02e99eb90b977301e3022b6c76584c80b9d52b155ab187cdd690e",
+        "0x988977dabff67085bc80a016a63be7ca87ef58688f572c31beb99df670e99079",
+        "0x5120c36b8c86d16f3b1720628eb2452195d6d86edcfeaaf5ac6ebdf9bb36ac76",
+        "0x59582618519213ad9fcbd3fd0b99441f469317b90f7de64480912f72054a1bbe",
+        "0xde9f1470c800e34f5e29121ac0e3a322fa1819899cf4449c5e685295c51db06a",
+        "0x2014268be852b7e0b972287b90bb721dae22b0a25099066ffefe124a9d06ccf8",
+        "0x39d04cdbbc7a7f105bdbf8b1e04c6522a3eb745dd70f6e874bebe4035e1dc3df",
+        "0x185decb395bc6c720710e7bf72fe9fc3a98dfe2e639e920772976492bc9900d5",
+        "0xd3fd6266b19ca5c2ba5441a91059d0336ed5abe3231654da14217879ab1b0ab8",
+        "0xf4784aaf5f8c2f9fd6648c2534f8bc7c71039e36302e3e04b60b833f90bd56dc",
+        "0x5ad62d6fa7f15f69f0598a048346734d5d47bce61445aedc4e2ecc06666ef8e9",
+        "0x98b47aad5f3c23dd88c3ed623debccc65b056ede2af493c9bc8e71c4490609c2",
+        "0x886c1b09ea5731acd44f5b70854c318e92e8f0ce6b3b389f8c14b7f44eecaffa",
+        "0x32ea221195cb267084e26e0bc1f331f0c4366b140a58f7a8edade1e27a64a75f",
+        "0x75b3caa7f509426f938120404b2e24fe0256135159cb41109d4da0dfa3efa651",
+        "0x500e2ee669df60817cecd5d14319271ff23fe21b35389734f5e91559484e53fa",
+        "0x13defdd7874ccd998a8036c13e0b6c281af21a022eef7f6c2036ff394405cfa8",
+        "0x844892d0d3260a7fc6ef40361d819b603261b0d8e1097a98b6cd6702517296ee",
+        "0x8ea4c71d018c0d0ee619912c8d5562a3e2b108d64cc927562fed39f6185190a1",
+        "0x366a9974d2f8ab570f594064df4f26d21fcd0ae185bde2ab803d1e8e37a40e61",
+        "0x8416edbc36547eb03fc4152e32f9f35e1172e2d4cdc0bb95657a82942d1be39f",
+        "0x70889f38121d4c698b87e6042f801a3c0194ff7dfa0d659f9aff031a1fc7e285",
+        "0xc1ff9365a411d6eee774c07d106d46784db4fbf4dc3e0d676044e133bf9b1338",
+        "0x3fd65fcf6d71be401b7b3198da04c2019182b2bd68bf97dc64cd4ed5ebcc3c18",
+        "0xe71796fdf68376b7302fbeb9372a25d2f68c76fbcc77a5cd8272b188b765c4d9",
+        "0x7c367f29f3d5fbb5578981061f915209c548513b58187865054938e6a8b937cb",
+        "0x4d399dca00e527ae7bf01356b15840c3c1f30698a1f5ff5e658cfc5b1f56a0e7",
+        "0x42e6854eb7f1854d0505483b1055fef9234af3cfea389d3815d7d9a64a888b72",
+        "0x06896526aa8c4f9dd46b7ca6cdf8e0b15615a24c4b23699f0fee2acecedaccb2",
+        "0xbcc24cd88bdec18d3288194f71e3c222f6cdbbffe517043c27487eaa5296866a",
+        "0x2de6ff3952977fe85e04e4ec392b5bc6ece673c95cff0942c95f45825ce0455d",
+        "0x86bc05bddcbb5ae605f382d2e7f79ac9684fca2268ce93bd55a0438f249a8a9f",
+        "0x77ceac8a96d2f911c60cb6a4e0f9fa1d7b68066a10d48f59357b960e51a41f7b",
+        "0x906216b88fbd6b03a4919806aaf20edba5b2d437917f0997e9b4ea8e0f634663",
+        "0x8b3c099f5b70d8496e1e99df08e4b527386292915618b90cfec7fa06ab15d49e",
+        "0xc73712df847850b42737ebdc5df32dc62bb2c01b655d04f1b7c18c14b47cd2c1",
+        "0x23acee3719f3f87e13d88de9665d4ef9fd1fd20c19c4a7c15fbe3345716fb593",
+        "0x0f148f8a0c1569d963fe1d4c68416766124b27f75a3eb2b2f1a1c08b646e144a",
+        "0x62125abba56054d4faef436424f7e624aec9e66cff6ee3d679a22ad00ac33537",
+        "0x28fec9e28487a997969d6a21817c2bf540c140934375ad84312ce0c86b885fe8",
+        "0x7baa7e247b8e7aad9ec68624a1aa3fc559d1e5a50a2f8c81c739d7a1b322d72e",
+        "0x06be85aea223f9f3a40dc77d29c2d1905610490ec6ce0bb37f3df8691e28301f",
+        "0x6ae51fe0bf3d790cdf340e49a8fa754b2cae7fff64b7e07d2536af3d7b252c8c",
+        "0x46d506a75774a6398e705174af30409eeead770cb9000dbfdea999c083800a70",
+        "0x7f7dfba3ed661ab377509a4dc53f703751d8c3d083c79839cc006aa896f684a3",
+        "0x8aa41dada541d46a5729ba2c6bb3e16b1b2c77f79199e0a0ecfb4069643dfd46",
+        "0xdfb49824c310965da5112d10be8a69424451d1283e09690eb3c1dd47b45783b7",
+        "0x8750368577908c8d5a3181bb858352746daaea60203e38e9fe04c451ad6cc23f",
+        "0x2203744e57195e15bd00f3a3d636a6704a3f1ed7f86d12cb7f67cb15bb0e547e",
+        "0xa240596fb5eaf3cde78b5d79542f4e895a29c0435b45fa3a08d40bc65033b811",
+        "0xebfda954dc45ba385a9e4a8d3f36ab9d164f3068ac24a3018120ccf89c03d592",
+        "0x8633e812efc965f6233a67106d824563dd5ea9c168c86f5be04c2067f4c8625d",
+        "0x2b08debcae320c01929fb35df6bd53cb89256f4fc41d6a26cc35b0cf13c3e92b",
+        "0x75d13ecc47dc7970386a991931209238f652a9deeccf9f4f337bcb474d4ad7cc",
+        "0xdbcbf89aa58467310c9a02fcfe806ab22ebbcec79933b18797f2c032e53d58aa",
+        "0xdc517be79eb9e22d08f299f4435cc5e9f14b66cfbe673a28d06f05d474f72ff8",
+        "0xdf4465c6c9fd4eaeaea68d41be89e1542a3501362c402680545c59d5e8fbdc03",
+        "0x75b48c6109878e176b5c0b2da8f445ea00a891887fc909d3b743363afb3b42fb",
+        "0x4e0ef54a4aabe8161488ed86611f3a132ed85fd46fb686dbcf144543c17e81b9",
+        "0xb0bea6e63e5ad4d36b34b4a8712528fdd46d1a8c7041fd7add8717ce44da6484",
+        "0xc576fa362a9d4d120f07ab2a2cdf1b11f8270f84f3a41912a82fa25be10c9539",
+        "0x4bdc75d92163cc5b9eb4a300568b701e2510375ec1f311c3e7ff5d49bbac700b",
+        "0x50f90c27d89335231b61b7a05d77f858ea2bcc5fd64d12ab3e6f980626f2b654",
+        "0x7c000a018a373d881de49d23bd609004936bb6c9927c7973663fda8a37532a56",
+        "0x42187962ebf250a478d6297f71314570dcda79459de25fbe80aa04adb2cafac0",
+        "0x02b5401084948aea88d11637b94a06fddc24e60cd169888c524d76096cad796b",
+        "0xf7a2cc1fd16f97f7ac2a9aef55ff14201332cd40743a954968e78b0e523e3a55",
+        "0xcb2efc6b56d14b22600239b51046d4be4e3d84a50499f4924c1cbc9768107acb",
+        "0xe619a82f40ed2dfc9fefdea72b1d0f7019187bfb7e550897f1fd706acf9833f6",
+        "0x7c815e046adeb77d474bea6caea0f9741afa696f83770ef3608e7524d3e4258a",
+        "0xbf89f60ac9a1a49ae65291d78fbe0e660e70c2548e2012eedb566f07d6c09575",
+        "0xb3cb787e0512c0611acd21ddfa5def9a68b8ae14f92497d0c0e75388817e6601",
+        "0x7a1bb72de2e0716c1ff4e4029706d9594d9daf8e6b3323b0ae7f119f65ab2649",
+        "0x0eeb0a79ed182abe1f822c864919a763c54f097f43234f9c5b4988b52026826a",
+        "0xe024199c9005a05e68dc83a62aa337a490417fae57cebc343ca6356d1fdefbb7",
+        "0x5b5ef47043f633f48a14d5bcc82931f025b178d6eb0af852f4a716fd440c985b",
+        "0x6725b306d49e454506dcaeaf766e44af725e8a8215ffc1fd50225e9dd6cdba34",
+        "0x0c629deca1eb6e46d26b642228f7ca21b6429472e47bac2413d035d13832be53",
+        "0x7ac4cbef9d38ba3d8cc7adbc6342dd57067fb6261f444d7adce1be9262a88471",
+        "0x0747dff733333d7f290c8343224c3fb17e9c593e1729977fa585396023671435",
+        "0x7fb904bf1f6fa7050fbbce9895329fad7bc57a1b2238993079b85eba0faef048",
+        "0x544703d9244c3429528ecf7630d22fd141b6b53ebcd6b9be24d8e65479d23b55",
+        "0xfc69247a7c7ec4ce000fd3468d61070b93c068e11a051bba4eabc19f8430d39f",
+        "0xfbb2c467f73075adc95b59313d5c9c21145dbcaabc0dcb3782156f86b958cbc2",
+        "0xfaa30a76a11c3bfc0701987d99f6ea1207f2060fe23a39fa7728e8d16c0c2a91",
+        "0xf8017ba94067f1958e4b6d1cfda6a3eaa04b2fe91c77ce453400b541aa9c9e4f",
+        "0xf21a2ddd7db817c26145bd1fad10ba3af92a0cd1edaa5be2e66c674e68ca5741",
+        "0xf10cacb755be6c4942fba05dd1f71e7041e34ebf8238e11224e518d530c9a417",
+        "0xefd6ad2e087c017575b55123aab1900f834a1fb7a7b0e83e89b53c68ce5e8e1b",
+        "0xef2502a877dd3f58c94bf45fc9c18b014c37b125f2d95937ded8127cd691309f",
+        "0xed6dc1748d6d215956419f3e1e301b90f4be00eb46568b373f593fde9ed50500",
+        "0xea0c0e91130b086fadb8d508d6798c16283799d05477885ccf09d9cc7e010b6d",
+        "0xe88f9d469bff617845719570f1a6112e7be192b1ec5e4d62b8be70fa6076da5c",
+        "0xe864e60075caa86f50956f9e430213973edee994015be1b6614f94cafef5a19a",
+        "0xe4392ecdc55f0af0593be8e71629ac40b56eed6bd3df8912ec67ce4b841c985e",
+        "0xe1a0ea8813d0871d07fb12913ae7bd5b8f4374dc25fcd981d1532671af4e6946",
+        "0xdfc2088a1c80bbb3abfffe846aebe5c9e84ee8cd7613ec74306a75ea6f755ea1",
+        "0xdfb107d2292029dc34bb908caa077ea764330714d411bd7007ed797178ee4382",
+        "0xdf9d255f326391fbedc2dbba2ebb35a682ccd875df24877f00fdfaf1d2bc4fef",
+        "0xdf7080047ebc8fb981d6be2620731455d506fe7ccaaecc423cd155deb9cae4b8",
+        "0xdcf55fc9ded99fa56bc6403a474fe091959c6626c8b30d2fca7a8b2fb99d6f01",
+        "0xdcb063446b747662b10903d6c80c7d0b6b9eb80dd922b78692a5c0053be228fd",
+        "0xd9d950ef166b159833c33b5d4b670cac48ac50b843570d83a04bff14e7400362",
+        "0xd6bf69ab1393c16194289fece319929b3cb0b5ffd777fd023254de6fc12e1894",
+        "0xd53c7cef1383ce0291ebbae94ef6bd2a020cb56da91c2ef1f62d21557cf9b53a",
+        "0xd1ee8c7a2eadaad6735fe02eb90f6da4f34bb625d49c5ba0c407938cc22d1b36",
+        "0xcda2e75d3f36992de10e14d037178f24e26dbcd0d58f186f5910adc99ee65389",
+        "0xcb54181e9fa4dcbd3ab1611603a248d216530cd97549f36c94be243fcfe0fdc2",
+        "0xca4e8eb2d8a3964f0ce47a7389fcfb072e6faee3822ea5aa85f0de3b6f415d29",
+        "0xc593eed430ae69785a12a9b2511928fabc0c765a8b0255882bfff62fec959970",
+        "0xc5282e9bbbbd939300be93bcc47e0ad820cbceb878fee319e4fe35a01dbc44b8",
+        "0xc42094e392434c3e0f2a5a947baab81f3043bff2993861f496f8b967974bbe08",
+        "0xc3b0bc5f47bf68faae0412e95a4d3736396989b1b3742875e65e2799eaadc134",
+        "0xc241f03e67de0b64054d0276f4d704fa7e1798f9767c570fa8c2a1d3d01b4f3f",
+        "0xc076b0ad1c3e83aa8cc1dc15d69b2734e89558f3db5210e41d96e1331efe7b87",
+        "0xbe2b71ac6c5c43a69dcd0df8fb48998e51e156e986ef6f61ce9af8c16b30085d",
+        "0xbdcaf0dbf8d3dcf02384563a5e88e4a4775019370f0e77b4f24898c7d88b197d",
+        "0xbd6606b5383e18489fd63d4e327ee276dfa959028f330ae36c1dc5f3ac33e1d8",
+        "0xbb587b05e44e3e4a9e4086a9ba17aec000f710bbe041b8de6ce9cbe8f1f97cd5",
+        "0xb99e87f7644570d97b0541b6c3496daea055d34df8f30fad64ec5c3af9f580c6",
+        "0xb9640016c66b90a6fa92dc93f49fea9ab9af7d33b8b6d6ff71e640a1639000d0",
+        "0xa7398f226c8e19d5b7e6629306375b75b74a27abd6b7a22d8cc17aa0b6528ad2",
+        "0xa72be57382a21a14c983309226fdc1d4f1f307d5fe2b5eab40ee0575af859b7c",
+        "0xa68a02fd4bd522090a408914dba4e70256c3b118efa65778e4c086b11e2e7066",
+        "0xa2a1e324dbaf5ec10413d16e0af9dcc321bb05bac8fdc3bf79e29d5adc175c08",
+        "0xa0fb443ceba6ef12f7c0fbbd0237ac9f787c3a50c976952eab0f910757959b0d",
+        "0x9e6874050fe3534f9e48b9d205e4aad7efc7beba19d636a0a14df5f90a239a5b",
+        "0x99d0d864616649fedebd4418984722372bbcf9811a5a318a6fde9ea6182dd981",
+        "0x95c3508483e5bd3f357d8dfb74e675004dcc2f101d400e631cce41683a809e03",
+        "0x92c9ee1d1d92894c972e222558a5b8d6909434320b505ea5fca170886c787959",
+        "0x91c2f4677cf176418a6d58bab128145638c784ee107ed68157efb2f06c05b44b",
+        "0x8c1ac107e02c4e753e308be7fbdddd37d668c5bc08d4029a3970c045d3afeaa4",
+        "0x86044e8392c46432bdbac2587824e49f35eec64722a93c8e90cb8f9c974d2b14",
+        "0x85d3ac1efebb196cd70b77cddb9de5912bcb5f4191adc355c6cd67e3f80d59fc",
+        "0x84a9e121c031f054d9cda33cf1e3a74479387a26e218d32c9c7478a83239b268",
+        "0x84a8815d3140dabe31e44971c5a5cba751b9cb850ddd6238ec3869d447ef3d6d",
+        "0x840ad71c89dbbdffd9967022ead8450a44f5724ab436e247d2a7d044e50d168b",
+        "0x83e25c598171c9a6f288b34e20ae0835ba1ea31674bc5b2f487ff1f87c1324c6",
+        "0x83d5ce0ab5c55967c5c45649fbbae9a9a3486603be9167ac34a564b576bcf14c",
+        "0x814eb8163699c32490633bcb16db5fdc20edd50f28264974f9ad5b8983723540",
+        "0x7fea4a64f6a07444715c804edc4cc19ece0e244e22c66612c590f79f04031761",
+        "0x7e324d53c9755c06aafe1edc5b2c2368fd279a55194118d00532bcdf6fdde6ce",
+        "0x7d94b0cde14a9e9e3baaef3e0308acb3792c33b4e4ec7a8bc39d78550bfca0e1",
+        "0x7c8fe0f34fa4342c8dc7ec595213199967d492592786af53f8dcf4773501d3f3",
+        "0x7c792eccda6c417bec8cc5f96265fd30df31d353ab7a5ac647aee71389e26eb2",
+        "0x7ad885942a131faaa3cf99ab67127151c24047e5e4a3a4d879198e5600d733e2",
+        "0x7ad1a2e677194cb9be976b8d8da414140b1b9a2b0583161cf765ad498e10eb22",
+        "0x750be8ef441023e7bfd134bcd42eec0222db8561f066adb0f358b192e5f989c6",
+        "0x74c7008c4769ad87a01b8740d5b5757492371911f40420bbd4f2747604d97c70",
+        "0x7201cb41669cbd843dea0bd53bdd7be40d1c1244df751ce94cbf617ff1dee44e",
+        "0x71c83f1f524159fdf9a493ae2dd2fbced74d67153ca0ba06a4deb95c88ca33a4",
+        "0x7170e9eb3aa6eb98335085d77481318c123a1cd761c3f6921f86e09ae13ec6d8",
+        "0x707517267bf99909a99ce2df27a0554029d932e4fed74b5c0e21757668048bbb",
+        "0x6da5b5936f9555a0850bbde496ec326c6e18d71891f51c7f86a78c55de6c1304",
+        "0x6aa020ac4d7f5cd2f1f665f11ce3876bace789aa856a5b27f18b4495566b0752",
+        "0x6931d3a8d85131dbabeaf9bb27524dcb518dd26e4b8e55529b073ffee4096b99",
+        "0x68f544b1c8d32f51b770ac2ed1515cc8e0bfc8c87cd328e8e4f02124bd518a89",
+        "0x68ca8d39023ef8a2b58299076f8f94dae44d9e4b5546be3ea103eba49f68bb8f",
+        "0x681fe8645d31c8931432be506baf74553c76f805b9286500ca9c6810503af879",
+        "0x66b01aaff6f57ef4506d694c10fd27fc5a77d37c68b568e8a53d952a54c511db",
+        "0x6225d5df036770972ef84a91d1948db7671a63128984000a7e184e27ceb6b6a9",
+        "0x5de584a438c694196b3fd1e96b0f10d580b55790d42994b81e024b8cebaa067b",
+        "0x5b16ca842b1057e4209e6598951bd0a77d15fc12a8a65fee21daf0176accbe71",
+        "0x5a90d244223aeff12e220717413e0efa28c4a7a2d01064a83ec9a5c809da7886",
+        "0x5a2751a86349bb97b1dc9cfbe202e0e889fad28791aae9d8a751e291e7ee4772",
+        "0x5814137765968b8f1d10b97d6200f9d8a3351f877a762448fc18aeb33106564c",
+        "0x5534203bd881d7c253e4e86e849268a8964c23d60b3e6fc85080768fdeb0a0fc",
+        "0x5472aba190232117b9a14636fa9c2e78f7eb3472763b3d2cff4003bc69aeb72a",
+        "0x4ee4aa2d37d892ed2386cb99bd4d219d48fea45c50e2cdc5f1da90dd0b5f9592",
+        "0x4ed37dd607043d5b25a85f1f43b2fb4286f3a8195ac40736f5b204686edbd6d8",
+        "0x4bcd2de7f0164b78e96329bc562271afce5e976558c4f373febad62807287470",
+        "0x4b4d94fdb3678e1d5fa9ebeb6a43e7476c2f4398172a2f9afc3f721003c6d536",
+        "0x4a280d6347f5027a218cce15bf13ef0e5aadb2411292979ad51de5ff9520a18a",
+        "0x4978418ff6437eeb4308bb5e286449339a571b3534c5d35cc710b293ff52f2dd",
+        "0x47e50007a7181adfd6427550a7a0f573bf4e461795d8ceab3941f4cfdac8f8cc",
+        "0x4513b9389ed68bcb95fd351d61520be108d3a0e6d7e2e0055efc35e0595f1565",
+        "0x42cd1ca9681b544b299c64a6c640fc8e0470ba1c19f18d1c6c42fd8d89106cf3",
+        "0x3b7ab608b9bcc2dd5fb787cffb1e50dcd1fd4f8c251e816317e5561d6b1e45d6",
+        "0x3abf1fab99b007457131dfc52ff2511806b9d05f0a84f789e8b728b9e01140c3",
+        "0x368e1b82f3095e29ea7e5fa6999ad877ccc885f7d3901b11f0f014f7e0b6ad33",
+        "0x2f6e5b087121f59b582da956b86d657a138be42c811b1de6c1d795515cefe713",
+        "0x2a585eb301eeb0c67495870c4534e205a5591899c76addcb38b6d087f640296d",
+        "0x2382d51534c1672d4c1b81e4f0d6667c0de3e6457a2afa362c713de09c3592af",
+        "0x2061d08a5e74ceafed0a9facfda202f1db41b064289deb58befc0bf805b83bfb",
+        "0x1d551edb716fb2f7e1dd32b245d3e02f297f702f585e1430b78ec950f410e290",
+        "0x1d1b5d9cc4033a88d97bc8f25bd9a60ca2be9afd60bae21007d689159c45c024",
+        "0x1c27a1be451de4ba3d4adf75c805c3be3f2dec41511fa9c60ac2825dc4ba3106",
+        "0x1bb563e827990674057b3060e3b2f8d05d24b849fb8738e06d6e66382b0471fa",
+        "0x19f0bb40a78ef4dd17ce427c1babbbc9814247607524114b7b431ea9bf65278e",
+        "0x199dbbb1ef325bfb5640b9b5950d427ef11f7e0939cd2e28c89f178068ccd64d",
+        "0x1580d1936bd903398c30f65919bab7d8f09a4f5244bcc4370bd91e53ec4a1f3f",
+        "0x12df4b0ca386602548c56d334241c08a17c3e7da4a5a070593f90b8e2f22a086",
+        "0x103cbbca288cb9718ceb059cc1cd24dea9737f495f57b9169c85dd3c729f9a05",
+        "0x0d86dedfdb633bd7386c5dd403561cf762aec1749a167b08bfe62a7a6713e68f",
+        "0x0cddc5e2c525e421a7b3a6f47a6cfd80a6e2e053baf3c63effb68a38c1cf2f0b",
+        "0x0cd5131de2a3da355aa245a37e6a3f7841f8fd306a45c35f87111f5b339075c9",
+        "0x0a339b55976f5f45ad7241e9561c6465b4980109852bf50f2b5fd17f7808ac4d",
+        "0x09a78e783414a87a7d2352350dfcc3a063a683aabe29454ea22ecb3e8295b293",
+        "0x0585e48aaaad539ed03072bebb40f9a73ac82e1fa91e44fb6c6542dbf838edb2"
+      ],
+      "values": [
+        {
+          "treeIndex": 156,
+          "value": [
+            "0x02bb3abe15b69262963cef8143148aeda47c3dbf",
+            "95330644127265406016586"
+          ]
+        },
+        {
+          "treeIndex": 188,
+          "value": [
+            "0x04aef00489f3022d779d7a3eabf6b0189dd2f136",
+            "2447389404123311575001"
+          ]
+        },
+        {
+          "treeIndex": 172,
+          "value": [
+            "0x05d332a66f7e206bf1d0b88fb5f2c6a3f3b2e51f",
+            "44094279422851252896181"
+          ]
+        },
+        {
+          "treeIndex": 193,
+          "value": [
+            "0x0f17d5143bc1952cece8a630202311a4dcdea9f9",
+            "9555414968691988242063"
+          ]
+        },
+        {
+          "treeIndex": 139,
+          "value": [
+            "0x0f679d10bda28868951eae2b48b47fc39c9aa588",
+            "3150708913638879986014"
+          ]
+        },
+        {
+          "treeIndex": 133,
+          "value": [
+            "0x11462ebc66110f498b53091b5345abb18b6b29db",
+            "2825830368069112205355"
+          ]
+        },
+        {
+          "treeIndex": 202,
+          "value": [
+            "0x14f7b8dec56225d00eeeb4a5c3048e201fd0657c",
+            "41777572179732313575525"
+          ]
+        },
+        {
+          "treeIndex": 182,
+          "value": [
+            "0x17df1123333eb91f42bd6a3df7ce8b3ea28579e3",
+            "3351560731655882909484"
+          ]
+        },
+        {
+          "treeIndex": 123,
+          "value": [
+            "0x189c4fd81db436907ac16822fe065a3da107813a",
+            "1078841962646776026339"
+          ]
+        },
+        {
+          "treeIndex": 146,
+          "value": [
+            "0x19914bb480a9b95a45891557157257bb250f8206",
+            "10390240488862150770122"
+          ]
+        },
+        {
+          "treeIndex": 147,
+          "value": [
+            "0x19b0ee147627addd8d6e51cd4556e526160a3d21",
+            "114739132898358343255799"
+          ]
+        },
+        {
+          "treeIndex": 134,
+          "value": [
+            "0x1afa01210b7d5231a5dc7167e39577a365b9b597",
+            "13138767404568602868395"
+          ]
+        },
+        {
+          "treeIndex": 215,
+          "value": [
+            "0x20134564f2eed030a83d91cc37facf53256252ad",
+            "16556766313559552264481"
+          ]
+        },
+        {
+          "treeIndex": 140,
+          "value": [
+            "0x21737e61bcb3260bc25067b82d6895e59477ef5d",
+            "9347240136068738089903"
+          ]
+        },
+        {
+          "treeIndex": 175,
+          "value": [
+            "0x21c61587e7f991e37ca46080d9c4f83303420748",
+            "10468075603337293042346"
+          ]
+        },
+        {
+          "treeIndex": 130,
+          "value": [
+            "0x22532b04afd52b6351d78d97645b985dde260064",
+            "707265309225447588155"
+          ]
+        },
+        {
+          "treeIndex": 170,
+          "value": [
+            "0x2335663e5908b0bc9391af9ed093282ddb4e2ddf",
+            "12257270825503445249622"
+          ]
+        },
+        {
+          "treeIndex": 218,
+          "value": [
+            "0x25fe13fdc1d2f72b622ddc8a411d10eb411a7bd6",
+            "19767490610264104576002"
+          ]
+        },
+        {
+          "treeIndex": 209,
+          "value": [
+            "0x2a59e971079ba3eabee9716a5011d321a20f7c10",
+            "231742611205500348761894"
+          ]
+        },
+        {
+          "treeIndex": 195,
+          "value": [
+            "0x2b4efcbc46cea11d3b8a45a7b7d3908d8998458b",
+            "2384485928804522012761"
+          ]
+        },
+        {
+          "treeIndex": 149,
+          "value": [
+            "0x2c26068a12feab6e307c6a93f37abacd1759c559",
+            "93182843750000000000000"
+          ]
+        },
+        {
+          "treeIndex": 220,
+          "value": [
+            "0x2d8db64ef4e2ced8aa8858072c96711218c52a79",
+            "289584374999999999999998"
+          ]
+        },
+        {
+          "treeIndex": 151,
+          "value": [
+            "0x30ecfc0af2c322e475ee0a2be8f21fff2721b3f1",
+            "2218241197116176526487"
+          ]
+        },
+        {
+          "treeIndex": 197,
+          "value": [
+            "0x3345d118975e77a19fe02c5fa1cb0e54f35fee65",
+            "66495261547639970902050"
+          ]
+        },
+        {
+          "treeIndex": 194,
+          "value": [
+            "0x33d68ec05d2d0cc05de92a41a5c0924dddeac83a",
+            "12914417483305365295426"
+          ]
+        },
+        {
+          "treeIndex": 160,
+          "value": [
+            "0x34d36bf1683330583b0bfad1089bb372ea51080e",
+            "7117145039600596238909"
+          ]
+        },
+        {
+          "treeIndex": 163,
+          "value": [
+            "0x36b450c1078a9f6e275edf5013515acbf738c648",
+            "55783308317399617590822"
+          ]
+        },
+        {
+          "treeIndex": 128,
+          "value": [
+            "0x36e641aa8e0ab62970b5fc649cff75ca76d5aa98",
+            "87103910727155048187118"
+          ]
+        },
+        {
+          "treeIndex": 206,
+          "value": [
+            "0x380212340040711c85cbbb43ef7342f49e44a26d",
+            "18088185223016683690840"
+          ]
+        },
+        {
+          "treeIndex": 201,
+          "value": [
+            "0x38cfbaae20a95fa24c67b2e74c4acba7fb2938ea",
+            "12010269717200418154361"
+          ]
+        },
+        {
+          "treeIndex": 118,
+          "value": [
+            "0x3a53889b140d3386acd335a8ef78c26ce6cc1a90",
+            "7104276650420136004755"
+          ]
+        },
+        {
+          "treeIndex": 176,
+          "value": [
+            "0x3bd6c6933e019ca1cd0619a6168b4e3555518bfc",
+            "6919829738833539315211"
+          ]
+        },
+        {
+          "treeIndex": 226,
+          "value": [
+            "0x3dc3e1e5340258f3c9bd3c2ccbf2f450f3503769",
+            "138459064845890410958903"
+          ]
+        },
+        {
+          "treeIndex": 222,
+          "value": [
+            "0x3dc78bda545daa940aa039b8b48f3fb3d5e584d9",
+            "1366307983730978295300"
+          ]
+        },
+        {
+          "treeIndex": 187,
+          "value": [
+            "0x400fd0b9786f1d230749f10719dd8c95aab1d0da",
+            "156380898614635643820150"
+          ]
+        },
+        {
+          "treeIndex": 171,
+          "value": [
+            "0x470bed46799399a9c80c4c611823b3072d73036e",
+            "207270471855815211453999"
+          ]
+        },
+        {
+          "treeIndex": 210,
+          "value": [
+            "0x473d65fee18ce4a2b850d59efd348fa420834396",
+            "21624211621715314070477"
+          ]
+        },
+        {
+          "treeIndex": 198,
+          "value": [
+            "0x48fc5b15aa8322f42da8c76e0b04a322c977e94f",
+            "42500000000000000000000"
+          ]
+        },
+        {
+          "treeIndex": 191,
+          "value": [
+            "0x4a87606fa12c4857807c8e846d513fe31f9def74",
+            "2235555295177961640450"
+          ]
+        },
+        {
+          "treeIndex": 224,
+          "value": [
+            "0x50975580289b65d057322c577fa6686ed4d707b9",
+            "6209471069097637015238"
+          ]
+        },
+        {
+          "treeIndex": 213,
+          "value": [
+            "0x53dae40fe6d0389525bb5084370381ec02479e82",
+            "16855755526528682936090"
+          ]
+        },
+        {
+          "treeIndex": 126,
+          "value": [
+            "0x5556c663430c10db48c395218ff3423d5b1ff51c",
+            "5614370947983415001884"
+          ]
+        },
+        {
+          "treeIndex": 136,
+          "value": [
+            "0x5930e38d356424cc1aeaf60f36f242b2fc848ed9",
+            "7258697320585658814605"
+          ]
+        },
+        {
+          "treeIndex": 219,
+          "value": [
+            "0x5b1273b81f5f927b6136b48b56155f6a4a9377dc",
+            "18554152306024771346104"
+          ]
+        },
+        {
+          "treeIndex": 231,
+          "value": [
+            "0x5ba72fa2ee4ea7b6fda541103c2b4e76a4e0efb6",
+            "32015327800631329650282"
+          ]
+        },
+        {
+          "treeIndex": 212,
+          "value": [
+            "0x5cdc18c1923ff89f6338c79d60f67c90699c954c",
+            "1950828545552316531288"
+          ]
+        },
+        {
+          "treeIndex": 166,
+          "value": [
+            "0x5e28cf6b1287bcb4fddbdc093884f4c68e4f9a69",
+            "3377297510016803377793"
+          ]
+        },
+        {
+          "treeIndex": 119,
+          "value": [
+            "0x62306842424eab67160ebb94c556d2c3f0225a0d",
+            "1464329144710174300770"
+          ]
+        },
+        {
+          "treeIndex": 127,
+          "value": [
+            "0x64df09a55dae8f7717542eeabda95fd6f4a2e7a0",
+            "22906339550670150100233"
+          ]
+        },
+        {
+          "treeIndex": 205,
+          "value": [
+            "0x689f6d6efe0234bf9741a14f57e6e79acdac5195",
+            "18941145832742442485047"
+          ]
+        },
+        {
+          "treeIndex": 141,
+          "value": [
+            "0x68f339ff15e266a714012c635a778f032cd3e77b",
+            "334949631448470222276462"
+          ]
+        },
+        {
+          "treeIndex": 216,
+          "value": [
+            "0x6a938f97505dc411e1e2527196dd64e9db330457",
+            "169873372376560892385785"
+          ]
+        },
+        {
+          "treeIndex": 211,
+          "value": [
+            "0x6b5ca4508ebb2f3c87d3a17298d21a9345103fd9",
+            "178526562500000000000000"
+          ]
+        },
+        {
+          "treeIndex": 161,
+          "value": [
+            "0x6bc82f11fa9cbf797a8fe1ea3a5878edff60ce99",
+            "46452533655459322736296"
+          ]
+        },
+        {
+          "treeIndex": 230,
+          "value": [
+            "0x6bfd73ee5b05a259618c923aade2e22da766d060",
+            "257856960210049111183859"
+          ]
+        },
+        {
+          "treeIndex": 124,
+          "value": [
+            "0x6c36ec2dee7eca0c30fd55948254a1dc9e9efacb",
+            "5577245079077651397060"
+          ]
+        },
+        {
+          "treeIndex": 196,
+          "value": [
+            "0x6ce47074945bc07f15b683fa180c0970b1b7af14",
+            "93074938964454588486113"
+          ]
+        },
+        {
+          "treeIndex": 129,
+          "value": [
+            "0x6e77e728c2c685e0fa81fa3842044c036c10188a",
+            "26529636711281070745697"
+          ]
+        },
+        {
+          "treeIndex": 173,
+          "value": [
+            "0x70bfabb0c53d5188f8158a264120cd374026ed02",
+            "115107444561209523911272"
+          ]
+        },
+        {
+          "treeIndex": 227,
+          "value": [
+            "0x74e3da73b881d173379125bd15cc23ed62df3a01",
+            "220200409722222222222220"
+          ]
+        },
+        {
+          "treeIndex": 157,
+          "value": [
+            "0x78f9a5d87530c65726570532a31b17fffef90344",
+            "186561217202564744145715"
+          ]
+        },
+        {
+          "treeIndex": 168,
+          "value": [
+            "0x79349de35efb4d02b2f55cbe8a76266584399462",
+            "70548175780063442721981"
+          ]
+        },
+        {
+          "treeIndex": 225,
+          "value": [
+            "0x79da38a24d3fb973c7a588a2ba8fe99c7b776137",
+            "88988588152084416140551"
+          ]
+        },
+        {
+          "treeIndex": 125,
+          "value": [
+            "0x7ded50acb8d620e1d11e60fdf99b85c5a21560ad",
+            "6787762906309751434034"
+          ]
+        },
+        {
+          "treeIndex": 153,
+          "value": [
+            "0x7e93261bd78a91fe4a391da7c4ac6eb69f1602e5",
+            "114618265369817862135455"
+          ]
+        },
+        {
+          "treeIndex": 152,
+          "value": [
+            "0x7ee6d4b7ec42b1373283b0e46d66c24673de97c6",
+            "19881723753059225535170"
+          ]
+        },
+        {
+          "treeIndex": 135,
+          "value": [
+            "0x7f7b499459eaf9fcb14d702f913077cb627ff2f8",
+            "15886076962071677325978"
+          ]
+        },
+        {
+          "treeIndex": 204,
+          "value": [
+            "0x82b627c3dd672aefe82c336f009d6afb8dd34664",
+            "7224381616104431523527"
+          ]
+        },
+        {
+          "treeIndex": 179,
+          "value": [
+            "0x836f027e3546b4dccf033f68e0694c7f1b6d33e8",
+            "7245828931405198580451"
+          ]
+        },
+        {
+          "treeIndex": 185,
+          "value": [
+            "0x863ca3edb20d4769cd7a35e66918f313e40633a5",
+            "42500000000000000000000"
+          ]
+        },
+        {
+          "treeIndex": 190,
+          "value": [
+            "0x874e85445647d28fcdf06f327df19cbffd4d718a",
+            "15459733535998563985378"
+          ]
+        },
+        {
+          "treeIndex": 155,
+          "value": [
+            "0x89b0a524c407bc7d6d1baae6a281a041f4ceecc8",
+            "6340573359117340012516"
+          ]
+        },
+        {
+          "treeIndex": 217,
+          "value": [
+            "0x8bf422d04eee78682b3eb42290ffb441bfe70594",
+            "56909194240353722657850"
+          ]
+        },
+        {
+          "treeIndex": 228,
+          "value": [
+            "0x8d7d769cdd818b66abab8abcafe0a7545197f524",
+            "20002522665559774755436"
+          ]
+        },
+        {
+          "treeIndex": 158,
+          "value": [
+            "0x8f2496e602a8810659dce936d9a3d08d47fde896",
+            "17464381970546637680981"
+          ]
+        },
+        {
+          "treeIndex": 203,
+          "value": [
+            "0x93762beb09fdd82a0bdc76abe27661f258541a31",
+            "127947222610663780728975"
+          ]
+        },
+        {
+          "treeIndex": 167,
+          "value": [
+            "0x971b296295ff79780e982729011f3114c599f84c",
+            "3967739107040704800546"
+          ]
+        },
+        {
+          "treeIndex": 186,
+          "value": [
+            "0x98ccf1b657b8ca30cde3b10d84204fa718da37c7",
+            "2095005575054166719460"
+          ]
+        },
+        {
+          "treeIndex": 184,
+          "value": [
+            "0x995cdabb8bbe47ec8ab410b240334965886ce325",
+            "4953624083536783256762"
+          ]
+        },
+        {
+          "treeIndex": 165,
+          "value": [
+            "0x9eea0c6674e920a88a12f3b8010544a416c29e38",
+            "82859652431821487832895"
+          ]
+        },
+        {
+          "treeIndex": 159,
+          "value": [
+            "0xa2bd4a27bc948636363336812acddf89660049d1",
+            "80061108638845491135959"
+          ]
+        },
+        {
+          "treeIndex": 208,
+          "value": [
+            "0xa32ade22cf93bbc768bc8a7702ec24ff99b834af",
+            "15910120708826487551432"
+          ]
+        },
+        {
+          "treeIndex": 145,
+          "value": [
+            "0xa3ccb898232a198b40d837866c3379dea9c63414",
+            "16460819646064756809099"
+          ]
+        },
+        {
+          "treeIndex": 183,
+          "value": [
+            "0xad7f6d7a3cb91d8e5267aeb6eb5a042d9f2606a5",
+            "7099987187359982593370"
+          ]
+        },
+        {
+          "treeIndex": 223,
+          "value": [
+            "0xb1cbcc0c346824c7531103e9f0512b5fd1278661",
+            "36393754731394809110232"
+          ]
+        },
+        {
+          "treeIndex": 162,
+          "value": [
+            "0xb2968457d9d0a20237202ee5f5666dbb4d2be3e7",
+            "99124820210293978812021"
+          ]
+        },
+        {
+          "treeIndex": 177,
+          "value": [
+            "0xb4a4e05106f88532ad561bab675f3a57dc136239",
+            "2151554141414877188893"
+          ]
+        },
+        {
+          "treeIndex": 150,
+          "value": [
+            "0xb4bce6d50c9d2bc4c20dc97b2b8368ed9cb1cc8b",
+            "9799235181644359464627"
+          ]
+        },
+        {
+          "treeIndex": 214,
+          "value": [
+            "0xb6defe5f313e2c1d0ff8860105d60eb21903d266",
+            "18709529416350268461395"
+          ]
+        },
+        {
+          "treeIndex": 117,
+          "value": [
+            "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+            "163088522730824948349284"
+          ]
+        },
+        {
+          "treeIndex": 122,
+          "value": [
+            "0xb84878d518f77640036c3189283e57c0acad9df1",
+            "27546144973257675807717"
+          ]
+        },
+        {
+          "treeIndex": 148,
+          "value": [
+            "0xb8663d88781b3e5350fe6925ea6895d45f789eee",
+            "25679142533471260257208"
+          ]
+        },
+        {
+          "treeIndex": 138,
+          "value": [
+            "0xbb39121598069dcd1cd57309a91f1ecece774fcb",
+            "15734234221174015523132"
+          ]
+        },
+        {
+          "treeIndex": 144,
+          "value": [
+            "0xbd411ff2dcca1b77cce694e1b9a31a64c3040056",
+            "4756897023064476280147"
+          ]
+        },
+        {
+          "treeIndex": 132,
+          "value": [
+            "0xbe38a79090b0056e1e0c2b4f62c803dcfc35eee7",
+            "48203668688457252706665"
+          ]
+        },
+        {
+          "treeIndex": 116,
+          "value": [
+            "0xc06f71181833fa77d91bdd5670174bfbd21c96e4",
+            "59695197443757600324280"
+          ]
+        },
+        {
+          "treeIndex": 180,
+          "value": [
+            "0xc3debcd2a845baa5121a2d2df2483b178401af9d",
+            "17314013218267191546426"
+          ]
+        },
+        {
+          "treeIndex": 229,
+          "value": [
+            "0xc5134b3c40d63191b781843b2ed3d274df961ce7",
+            "6230544856647763074984"
+          ]
+        },
+        {
+          "treeIndex": 169,
+          "value": [
+            "0xc5160e67a9eef31077957801f54823b926a9300c",
+            "209018856419226374752645"
+          ]
+        },
+        {
+          "treeIndex": 174,
+          "value": [
+            "0xc6907911a6ad0f5dc1be40639b632def943c2b4a",
+            "157210156249999999999999"
+          ]
+        },
+        {
+          "treeIndex": 232,
+          "value": [
+            "0xc93a27251ada401860207f4a86fa62112ba46b3d",
+            "368347215108010504872637"
+          ]
+        },
+        {
+          "treeIndex": 142,
+          "value": [
+            "0xc97a6f4493d423d11391a837d1b20a2f15f27e8b",
+            "40678145793499043977055"
+          ]
+        },
+        {
+          "treeIndex": 207,
+          "value": [
+            "0xcd1380c4d586b725f314ca9ee4838f4f34d40b03",
+            "98695225641676089241969"
+          ]
+        },
+        {
+          "treeIndex": 181,
+          "value": [
+            "0xd1135d6313f9c76cf01e4cc2b972210fb763237b",
+            "68989780417010042544150"
+          ]
+        },
+        {
+          "treeIndex": 200,
+          "value": [
+            "0xd12b07c014adca5cd3b174c3200c8f8c59fb6233",
+            "862649354434068649189"
+          ]
+        },
+        {
+          "treeIndex": 120,
+          "value": [
+            "0xd4455702da27f5b2f2c9ab3a85dc04eb809a2897",
+            "7766620907493834399083"
+          ]
+        },
+        {
+          "treeIndex": 131,
+          "value": [
+            "0xd652df475c96a75dcb7a9b727c98c720cec3850e",
+            "8269598470363288718929"
+          ]
+        },
+        {
+          "treeIndex": 121,
+          "value": [
+            "0xda74ad8d3491916a4e460210129bf6da0e9b8d2f",
+            "6066013391911920389582"
+          ]
+        },
+        {
+          "treeIndex": 154,
+          "value": [
+            "0xdde5032e5660d22657c0993c36044d0fdfa7dd44",
+            "29673124937517878754906"
+          ]
+        },
+        {
+          "treeIndex": 178,
+          "value": [
+            "0xe0232ac1cdf23bb5dfb2e495c23005480c15c171",
+            "12508740708488290827983"
+          ]
+        },
+        {
+          "treeIndex": 189,
+          "value": [
+            "0xe8d9d5ee6e1ebe118059a37b01aba159ba0adea7",
+            "7284434098946579282914"
+          ]
+        },
+        {
+          "treeIndex": 199,
+          "value": [
+            "0xe936a0570d68a5839e1b4fde4cf216db3daeabc4",
+            "150351489172517865873322"
+          ]
+        },
+        {
+          "treeIndex": 137,
+          "value": [
+            "0xeabd1672d6c38720b5cfe94c7c9840bf0cd7e798",
+            "48230727055449330783938"
+          ]
+        },
+        {
+          "treeIndex": 221,
+          "value": [
+            "0xede36fd60210d1d97e5ebd7a852bb4f1b94c5666",
+            "456094088384793766727224"
+          ]
+        },
+        {
+          "treeIndex": 143,
+          "value": [
+            "0xf52e4379b0227bc0d6cef21995fd1716dcb95d24",
+            "19715685329751202526846"
+          ]
+        },
+        {
+          "treeIndex": 164,
+          "value": [
+            "0xfa6477e40e52333473f6c75741a9854e9cdb7306",
+            "9488799022252548193372"
+          ]
+        },
+        {
+          "treeIndex": 192,
+          "value": [
+            "0xfaf09a90f8b218aba3d930138946d4803c4f5de9",
+            "13479923518164435946462"
+          ]
+        }
+      ]
+    },
+    "weekIndex": 2
+  },
+  "epoch": 3,
+  "period": "2026-12-14",
+  "root": "0x285df66c2235d9ae9b9af0c0a8a508e63e20b0ea117795333d60e6c254e0372e",
+  "status": "active",
+  "total": 6.721698853980507E+24,
+  "tx": "0xf4d02cbc2f40f5995fd1ac95d06fce6fc274607f081e5ee37d212f89ed353e3c"
+}

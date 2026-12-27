@@ -1,0 +1,23 @@
+name: Copy paydays
+# Paydays post Sundays at about 6 pm PT (02:00 UTC Monday). This runs every day after that, so a late or re-posted
+# payday is picked up too, and can be run by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./scripts/sync.sh
+      - name: Commit new or changed paydays
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paydays
+          git diff --cached --quiet && exit 0
+          git commit -m "Paydays: $(git diff --cached --name-only | sed 's#paydays/##; s#\.json##' | paste -sd, -)"
+          git push
